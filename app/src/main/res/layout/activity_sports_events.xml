@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/top_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:elevation="4dp"
+        android:background="@color/off_white">
+
+        <ImageView
+            android:id="@+id/backButton1"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_back"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </androidx.appcompat.widget.Toolbar>
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/backButton1"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:src="@drawable/ic_back"
+                android:clickable="true"
+                android:focusable="true" />
+
+            <!-- Academic Image and Title Row -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingBottom="16dp">
+
+                <!-- Academic Image -->
+                <ImageView
+                    android:id="@+id/sportsImage"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:layout_marginTop="10dp"
+                    android:src="@drawable/ic_sports"
+                    android:contentDescription="Sports Icon"
+                    android:layout_marginBottom="8dp" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="-45dp"
+                    android:src="@drawable/ic_dash" />
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sports events are organized to promote physical fitness, teamwork, and a spirit of healthy competition among students. These events provide a platform for showcasing athletic skills and fostering camaraderie through various indoor and outdoor activities."
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="-40dp"
+                android:paddingBottom="16dp"
+                android:textColor="#5B21C7"
+                android:justificationMode="inter_word" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-35dp"
+                android:src="@drawable/ic_dash" />
+
+            <!-- Key Features Heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‣ Key Features :"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="-30dp"
+                android:paddingBottom="8dp"
+                android:textColor="#A60202"
+                android:justificationMode="inter_word" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-35dp"
+                android:src="@drawable/ic_dash" />
+
+            <!-- Sports Tournaments Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:text="• Sports Tournaments : "
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:layout_marginTop="-30dp"
+                android:textColor="@android:color/black"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="-30dp"
+                    android:src="@drawable/ic_sportsev" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Competitions in popular sports like cricket, football, volleyball, badminton, and basketball, encouraging participation and teamwork."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-30dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Athletic Meets Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Athletic Meets : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="-60dp"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="-5dp"
+                    android:src="@drawable/ic_athletics" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Track and field events such as running, long jump, high jump, and relay races that test physical endurance and strength."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-5dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Indoor Games Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Indoor Games : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="-15dp"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="-10dp"
+                    android:src="@drawable/ic_indoor" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Chess, carrom, table tennis, and similar activities for students with an interest in strategy and precision."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-10dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Fitness Challenges Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Fitness Challenges : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:layout_marginTop="-20dp"
+                android:textColor="@android:color/black"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="-25dp"
+                    android:src="@drawable/ic_fitness" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Activities like marathons, yoga sessions, and obstacle courses to inspire a healthy lifestyle."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-30dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

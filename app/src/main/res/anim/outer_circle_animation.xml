@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:ordering="together">
+
+    <objectAnimator
+        android:propertyName="alpha"
+        android:duration="1500"
+        android:valueTo="0.5"
+        android:valueFrom="1.0"
+        android:valueType="floatType"
+        android:repeatMode="reverse"
+        android:repeatCount="infinite" />
+
+    <objectAnimator
+        android:propertyName="scaleX"
+        android:duration="1500"
+        android:valueTo="1.1"
+        android:valueFrom="1.0"
+        android:valueType="floatType"
+        android:repeatMode="reverse"
+        android:repeatCount="infinite" />
+
+    <objectAnimator
+        android:propertyName="scaleY"
+        android:duration="1500"
+        android:valueTo="1.1"
+        android:valueFrom="1.0"
+        android:valueType="floatType"
+        android:repeatMode="reverse"
+        android:repeatCount="infinite" />
+
+</set>

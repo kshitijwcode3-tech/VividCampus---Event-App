@@ -1,0 +1,342 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="0dp"
+        android:background="#ffffff">
+
+        <TextView
+            android:id="@+id/welcome_text"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Welcome To College Event App"
+            android:paddingTop="10dp"
+            android:textStyle="bold"
+            android:textSize="30sp"
+            android:fontFamily="@font/jaini"
+            android:textColor="#A48989"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="16dp" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/yb_logo_card"
+            android:layout_width="350dp"
+            android:layout_height="200dp"
+            android:layout_below="@id/welcome_text"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="26dp"
+            app:cardCornerRadius="30dp"
+            app:cardElevation="12dp">
+
+            <ImageView
+                android:id="@+id/yb_logo"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:contentDescription="YB Logo"
+                android:scaleType="centerCrop"
+                android:src="@drawable/college" />
+        </androidx.cardview.widget.CardView>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="16dp"
+            android:layout_below="@id/yb_logo_card"
+            android:layout_marginTop="-20dp">
+
+            <FrameLayout
+                android:id="@+id/frame_container"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginBottom="16dp" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="8dp">
+
+                <ImageView
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/ic_explore"
+                    android:layout_marginEnd="8dp"
+                    android:contentDescription="Explore Icon" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="430dp"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp"
+                android:layout_marginBottom="80dp"
+                android:layout_marginTop="-10dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp"
+                    android:gravity="center_horizontal">
+
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="170dp"
+                        android:id="@+id/academic_events_card"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#d6eaf8">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="60dp"
+                                android:src="@drawable/ic_academic"
+                                android:layout_gravity="center"
+                                android:contentDescription="Academic Event"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Academic Events"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center"
+                                android:maxLines="2"
+                                android:ellipsize="end" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/environmental_events_card"
+                        android:layout_width="170dp"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="2dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#f2d7d5">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="60dp"
+                                android:src="@drawable/ic_environmental"
+                                android:layout_gravity="center"
+                                android:contentDescription="Environmental Event"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Environmental Events"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center"
+                                android:maxLines="2"
+                                android:ellipsize="end" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp"
+                    android:gravity="center_horizontal">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/cultural_events_card"
+                        android:layout_width="170dp"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#f6ddcc">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="60dp"
+                                android:src="@drawable/ic_cultural"
+                                android:layout_gravity="center"
+                                android:contentDescription="Cultural Event"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Cultural Events"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center"
+                                android:maxLines="2"
+                                android:ellipsize="end" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/sports_events_card"
+                        android:layout_width="170dp"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="2dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#abb2b9">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="60dp"
+                                android:src="@drawable/ic_sports"
+                                android:layout_gravity="center"
+                                android:contentDescription="Sports Event"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Sports Events"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center"
+                                android:maxLines="2"
+                                android:ellipsize="end" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:padding="8dp"
+                    android:gravity="center_horizontal">
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/technical_events_card"
+                        android:layout_width="170dp"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#d1f2eb">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="90dp"
+                                android:src="@drawable/ic_technical"
+                                android:layout_gravity="center"
+                                android:contentDescription="Technical Event"
+                                android:layout_marginBottom="24dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Technical Events"
+                                android:layout_marginTop="-34dp"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/social_events_card"
+                        android:layout_width="170dp"
+                        android:layout_height="130dp"
+                        android:layout_marginEnd="2dp"
+                        android:layout_gravity="center"
+                        app:cardElevation="0dp"
+                        app:cardCornerRadius="25dp"
+                        app:cardBackgroundColor="#e8daef">
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:padding="8dp"
+                            android:gravity="center">
+
+                            <ImageView
+                                android:layout_width="100dp"
+                                android:layout_height="60dp"
+                                android:src="@drawable/ic_social"
+                                android:layout_gravity="center"
+                                android:contentDescription="Social Event"
+                                android:layout_marginBottom="8dp" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Social Events"
+                                android:fontFamily="sans-serif-condensed-medium"
+                                android:textSize="18sp"
+                                android:textColor="@android:color/black"
+                                android:gravity="center"
+                                android:maxLines="2"
+                                android:ellipsize="end" />
+                        </LinearLayout>
+                    </androidx.cardview.widget.CardView>
+                </LinearLayout>
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:visibility="visible"/>
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</ScrollView>

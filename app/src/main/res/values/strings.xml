@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Vivid Campus</string>
+    <string name="privacy_policy"><![CDATA[Privacy & Policy]]></string>
+    <string name="terms_conditions"><![CDATA[Terms & Conditions]]></string>
+    <string name="app_permissions_privacy_policy"><![CDATA[App Permissions & Privacy Policy]]></string>
+    <string name="default_notification_channel_id" />
+    <string-array name="issue_types">
+        <item>Event Registration Problem</item>
+        <item>Incorrect Event Details</item>
+        <item>App Bug / Error</item>
+        <item>Login / Account Issue</item>
+        <item>Payment Issue (if applicable)</item>
+        <item>Other (with text input)</item>
+    </string-array>
+</resources>

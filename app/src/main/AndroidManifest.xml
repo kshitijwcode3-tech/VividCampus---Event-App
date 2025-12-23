@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.myapplication">
+
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Vivid Campus"
+        android:theme="@style/Theme.MyApplication">
+        <activity
+            android:name=".ForgotPasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EventDetailsActivity"
+            android:exported="false" /> <!-- Main Activity -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Second Activity -->
+        <activity
+            android:name=".SecondActivity"
+            android:exported="true" /> <!-- Sign-In Activity -->
+        <activity
+            android:name=".SignInActivity"
+            android:exported="true" /> <!-- Sign-Up Activity -->
+        <activity
+            android:name=".SignUpActivity"
+            android:exported="true" /> <!-- Home Activity -->
+        <activity
+            android:name=".HomeActivity"
+            android:exported="true" /> <!-- Academic Events Activity -->
+        <activity
+            android:name=".AcademicEventsActivity"
+            android:exported="true" /> <!-- Environmental Events Activity -->
+        <activity
+            android:name=".EnvironmentalEventsActivity"
+            android:exported="true" /> <!-- Cultural Events Activity -->
+        <activity
+            android:name=".CulturalEventsActivity"
+            android:exported="true" /> <!-- Sports Events Activity -->
+        <activity
+            android:name=".SportsEventsActivity"
+            android:exported="true" /> <!-- Technical Events Activity -->
+        <activity
+            android:name=".TechnicalEventsActivity"
+            android:exported="true" /> <!-- Social Events Activity -->
+        <activity
+            android:name=".SocialEventsActivity"
+            android:exported="true" />
+        <activity android:name=".SelectVolunteersActivity" />
+        <activity android:name=".EventForm" />
+        <activity android:name=".ReportIssueActivity" />
+        <activity android:name=".RateUsActivity"/>
+        <activity android:name=".HelpActivity"/>
+        <activity android:name=".NotificationActivity"/>
+        <activity android:name=".AboutUsActivity"/>
+        <activity android:name=".HistoryActivity"/>
+
+    </application>
+</manifest>

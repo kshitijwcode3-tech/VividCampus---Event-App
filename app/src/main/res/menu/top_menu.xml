@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_share"
+        android:title="Share App" />
+    <item
+        android:id="@+id/action_rate"
+        android:title="Rate Us" />
+    <item
+        android:id="@+id/action_report"
+        android:title="Report Issue" />
+    <item
+        android:id="@+id/action_help"
+        android:title="Help" />
+    <item
+        android:id="@+id/action_about"
+        android:title="About Us" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout" />
+</menu>

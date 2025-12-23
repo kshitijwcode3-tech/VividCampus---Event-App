@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/top_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:elevation="4dp"
+        android:background="@color/off_white">
+
+        <ImageView
+            android:id="@+id/backButton2"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/ic_back"
+            android:clickable="true"
+            android:focusable="true" />
+
+    </androidx.appcompat.widget.Toolbar>
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Academic Image and Title Row -->
+            <LinearLayout
+                android:layout_marginTop="40dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center_horizontal"
+                android:paddingBottom="16dp">
+
+                <!-- Academic Image -->
+                <ImageView
+                    android:id="@+id/technicalImage"
+                    android:layout_width="100dp"
+                    android:layout_height="100dp"
+                    android:src="@drawable/ic_technical"
+                    android:contentDescription="Technical Icon"
+                    android:layout_marginBottom="8dp" />
+
+                <ImageView
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="-45dp"
+                    android:src="@drawable/ic_dash" />
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Technical events are designed to ignite innovation, problem-solving, and hands-on learning among students. These events provide a platform for showcasing technical expertise, fostering collaboration, and gaining exposure to the latest advancements in technology."
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:layout_marginTop="-40dp"
+                android:paddingBottom="16dp"
+                android:textColor="#5B21C7"
+                android:justificationMode="inter_word" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-35dp"
+                android:src="@drawable/ic_dash" />
+
+            <!-- Key Features Heading -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="‣ Key Features :"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginTop="-30dp"
+                android:paddingBottom="8dp"
+                android:textColor="#A60202"
+                android:justificationMode="inter_word" />
+
+            <ImageView
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:layout_marginTop="-35dp"
+                android:src="@drawable/ic_dash" />
+
+            <!-- Sports Tournaments Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:textStyle="bold"
+                android:text="• Hackathons : "
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:layout_marginTop="-30dp"
+                android:textColor="@android:color/black"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="-20dp"
+                    android:src="@drawable/ic_hack" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Intense coding or development challenges where students solve real-world problems within a set timeframe."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-20dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Athletic Meets Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Coding Competitions : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="-40dp"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="-10dp"
+                    android:src="@drawable/ic_code" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Contests that test programming skills, logical thinking, and algorithmic expertise."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-5dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Indoor Games Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Robotics Challenges : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:textColor="@android:color/black"
+                android:layout_marginTop="-20dp"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="150dp"
+                    android:layout_marginTop="15dp"
+                    android:src="@drawable/ic_robo" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Events focused on building and programming robots to complete specific tasks or compete in challenges. These events often encourage teamwork and innovative problem-solving."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="5dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+
+            <!-- Fitness Challenges Section -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="• Tech Quizzes : "
+                android:textStyle="bold"
+                android:textSize="20sp"
+                android:lineSpacingExtra="4dp"
+                android:paddingBottom="8dp"
+                android:layout_marginTop="15dp"
+                android:textColor="@android:color/black"
+                android:justificationMode="inter_word" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="start|center_vertical"
+                android:layout_marginTop="-10dp">
+
+                <ImageView
+                    android:layout_width="150dp"
+                    android:layout_height="200dp"
+                    android:layout_marginTop="-25dp"
+                    android:src="@drawable/ic_tech" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Knowledge-based competitions on current trends, tools, and concepts in the technology field."
+                    android:textSize="16sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="-25dp"
+                    android:textColor="@android:color/black"
+                    android:layout_marginStart="16dp"
+                    android:justificationMode="inter_word" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
